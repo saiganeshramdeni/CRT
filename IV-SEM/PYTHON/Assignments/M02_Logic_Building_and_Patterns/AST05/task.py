@@ -1,8 +1,6 @@
-from typing import List
+def number_triangle(n: int) -> str:
+    pass
 
-
-def Collatz_Sequence(n: int)-> List:
-   pass
-if __name__ == '__main__':
+if __name__ == "__main__":
     n = int(input())
-    print(Collatz_Sequence(n))
+    print(number_triangle(n))

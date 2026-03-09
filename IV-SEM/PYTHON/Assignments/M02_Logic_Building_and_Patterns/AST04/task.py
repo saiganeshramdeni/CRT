@@ -1,7 +1,6 @@
-def Reverse_String(s: str) -> str:
-   pass
+def right_triangle(n: int) -> str:
+    pass
 
-
-if __name__ == '__main__':
-    s = input()
-    print(Reverse_String(s))
+if __name__ == "__main__":
+    n = int(input())
+    print(right_triangle(n))
